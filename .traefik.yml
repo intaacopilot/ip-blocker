@@ -1,0 +1,19 @@
+type: middleware
+name: ipblocker
+import: github.com/intaacopilot/ip-blocker
+
+displayName: "IP Blocker (Whitelist & Blocklist)"
+summary: "High-performance IP whitelist and blocklist middleware for IPv4 and IPv6."
+
+testData:
+  whitelist:
+    - "10.0.0.0/8"
+    - "192.168.1.100"
+  blocklist:
+    - "10.0.0.5"
+    - "203.0.113.0/24"
+  trustForwardHeader: true
+  denyStatus: 403
+  log: true
+
+homepage: "https://github.com/intaacopilot/ip-blocker"
